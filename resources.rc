@@ -1,0 +1,4 @@
+#include <windows.h>
+
+100 ICON "app_icon.ico"
+1 24 "manifest.xml"
