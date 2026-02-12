@@ -1,5 +1,7 @@
 # Startup Panel
 
+[![Release](https://img.shields.io/github/v/release/tymanmimo/startup-panel?style=flat&color=#00ff7f)](https://github.com/tymanmimo/startup-panel/releases)
+
 A lightweight and functional startup manager for Windows, written in **C++** using the pure **Win32 API**. The application allows you to manage programs that launch automatically when the system starts.
 
 
